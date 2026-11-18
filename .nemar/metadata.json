@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008322",
-  "source": "openneuro",
-  "source_id": "ds008322",
+  "pipeline_stage": "validated",
   "title": "Duorhythm: EEG hyperscanning during dyadic joint rhythmic action",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Saisha S. Rankaduwa": {},
     "Chen Lam Loh": {},
@@ -16,29 +16,99 @@
     "Alexander Hölken": {},
     "Tom Froese": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008322.v1.0.10",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008322",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008322",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/imag.a.136",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "beh",
-    "eeg"
-  ],
-  "datatypes": [
-    "beh",
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "Saisha S. Rankaduwa was supported by the Killam International Research Award (which is supported by Dalhousie University’s Killam Alumni Fund), the Killam Predoctoral Scholarship Level 2 (Doctoral), the SSHRC Doctoral Fellowship, and the Nova Scotia Graduate Scholarship (Doctoral)."
+    },
+    {
+      "funder_name": "Dalhousie University Killam Alumni Fund",
+      "award_title": "Killam International Research Award"
+    },
+    {
+      "funder_name": "SSHRC",
+      "award_title": "Doctoral Fellowship"
+    },
+    {
+      "funder_name": "Nova Scotia Graduate Scholarship",
+      "award_title": "Doctoral"
     }
   ],
-  "acknowledgements": "Data collected in the Embodied Cognitive Science Unit (ECSU), Okinawa Institute of Science and Technology (OIST), Japan."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "beh",
+    "eeg"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".md",
+    ".png",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Duorhythm is an EEG hyperscanning dataset recorded from ten pairs of participants (20 participants) playing a cooperative two-player rhythmic shooting game in which partners coordinate shot timing alternately, simultaneously, or freely. Each dyad was recorded with two 64-channel BrainAmp systems on a single hardware clock, so the two partners' data are sample-aligned. The dataset also includes pre- and post-task resting-state EEG, continuous game behavioural signals, event files, and self-report questionnaires on display comfort, game familiarity, and coordination.",
+  "methods_description": "Two participants wore 64-channel Easycap actiCAP caps connected to separate Brain Products BrainAmp amplifiers, recorded together by BrainVision Recorder as a single 129-channel stream at 1000 Hz (reference FCz, ground Fpz, impedance below 25 kOhm). The game was built in Unity and synchronized via Lab Streaming Layer. Each dyad played 90 twelve-second trials (10 blocks of 9) across alternating, simultaneous, and free conditions, plus 2-minute eyes-open resting-state recordings before and after the task. Original XDF recordings were converted to BIDS with MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "joint action"
+    },
+    {
+      "term": "rhythmic coordination"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "dyads"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "9a00cbce5effd4114f86a71ab500751f2375c3d6332c9c919b4f6b12e0d14b40"
 }
