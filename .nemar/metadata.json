@@ -1,0 +1,44 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008322",
+  "source": "openneuro",
+  "source_id": "ds008322",
+  "title": "Duorhythm: EEG hyperscanning during dyadic joint rhythmic action",
+  "authors": {
+    "Saisha S. Rankaduwa": {},
+    "Chen Lam Loh": {},
+    "Finda Dwi Putri": {},
+    "Mariana Ganzerla Casagrande": {},
+    "Aaron Cid-Ramirez": {},
+    "Shannon Hayashi": {},
+    "Brian Morrissey": {},
+    "Tae Morrissey": {},
+    "Alexander Hölken": {},
+    "Tom Froese": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008322.v1.0.10",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "beh",
+    "eeg"
+  ],
+  "datatypes": [
+    "beh",
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Saisha S. Rankaduwa was supported by the Killam International Research Award (which is supported by Dalhousie University’s Killam Alumni Fund), the Killam Predoctoral Scholarship Level 2 (Doctoral), the SSHRC Doctoral Fellowship, and the Nova Scotia Graduate Scholarship (Doctoral)."
+    }
+  ],
+  "acknowledgements": "Data collected in the Embodied Cognitive Science Unit (ECSU), Okinawa Institute of Science and Technology (OIST), Japan."
+}
