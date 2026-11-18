@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Duorhythm: EEG hyperscanning during dyadic joint rhythmic action",
+  "description": "Duorhythm is an EEG hyperscanning dataset from 10 dyads (20 participants) who played a cooperative two-player rhythmic shooting game in which partners coordinated shot timing alternately, simultaneously, or freely. Recordings used two 64-channel BrainAmp systems on a shared hardware clock, so the two partners' data are sample-aligned. The dataset also includes pre- and post-task resting-state EEG, continuous game behavioural signals, and self-report questionnaires on display comfort, game familiarity, and coordination skill and level.",
+  "methods_description": "Two 64-channel Easycap actiCAP caps were connected to separate Brain Products BrainAmp amplifiers and recorded together in BrainVision Recorder at 1000 Hz, with reference FCz and ground Fpz. Game events and behaviour were recorded via Lab Streaming Layer from a Unity-built game. Each session had a ~20 min task of 90 trials of 12 s across three coordination conditions, plus 2-minute eyes-open resting-state recordings before and after the task. Data were converted from XDF to BIDS with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +18,26 @@
     "Alexander Hölken": {},
     "Tom Froese": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "joint action"
+    },
+    {
+      "term": "rhythmic coordination"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008322.v1.0.10",
@@ -53,26 +75,24 @@
       "funder_name": "Saisha S. Rankaduwa was supported by the Killam International Research Award (which is supported by Dalhousie University’s Killam Alumni Fund), the Killam Predoctoral Scholarship Level 2 (Doctoral), the SSHRC Doctoral Fellowship, and the Nova Scotia Graduate Scholarship (Doctoral)."
     },
     {
-      "funder_name": "Dalhousie University Killam Alumni Fund",
-      "award_title": "Killam International Research Award"
+      "funder_name": "Killam International Research Award, Dalhousie University"
     },
     {
       "funder_name": "SSHRC",
       "award_title": "Doctoral Fellowship"
     },
     {
-      "funder_name": "Nova Scotia Graduate Scholarship",
-      "award_title": "Doctoral"
+      "funder_name": "Nova Scotia Graduate Scholarship (Doctoral)"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "7.19 GB (206 files)"
   ],
   "formats": [
     ".eeg",
@@ -84,31 +104,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "description": "Duorhythm is an EEG hyperscanning dataset recorded from ten pairs of participants (20 participants) playing a cooperative two-player rhythmic shooting game in which partners coordinate shot timing alternately, simultaneously, or freely. Each dyad was recorded with two 64-channel BrainAmp systems on a single hardware clock, so the two partners' data are sample-aligned. The dataset also includes pre- and post-task resting-state EEG, continuous game behavioural signals, event files, and self-report questionnaires on display comfort, game familiarity, and coordination.",
-  "methods_description": "Two participants wore 64-channel Easycap actiCAP caps connected to separate Brain Products BrainAmp amplifiers, recorded together by BrainVision Recorder as a single 129-channel stream at 1000 Hz (reference FCz, ground Fpz, impedance below 25 kOhm). The game was built in Unity and synchronized via Lab Streaming Layer. Each dyad played 90 twelve-second trials (10 blocks of 9) across alternating, simultaneous, and free conditions, plus 2-minute eyes-open resting-state recordings before and after the task. Original XDF recordings were converted to BIDS with MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "joint action"
-    },
-    {
-      "term": "rhythmic coordination"
-    },
-    {
-      "term": "social interaction"
-    },
-    {
-      "term": "dyads"
-    },
-    {
-      "term": "resting state"
-    }
   ],
   "source_hash": "9a00cbce5effd4114f86a71ab500751f2375c3d6332c9c919b4f6b12e0d14b40"
 }
