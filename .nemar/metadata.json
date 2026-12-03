@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008322",
-  "source": "openneuro",
-  "source_id": "ds008322",
+  "pipeline_stage": "validated",
   "title": "Duorhythm: EEG hyperscanning during dyadic joint rhythmic action",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Saisha S. Rankaduwa": {},
     "Chen Lam Loh": {},
@@ -16,29 +16,89 @@
     "Alexander Hölken": {},
     "Tom Froese": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008322.v1.0.10",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008322",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008322",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "beh",
-    "eeg"
-  ],
-  "datatypes": [
-    "beh",
-    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "Saisha S. Rankaduwa was supported by the Killam International Research Award (which is supported by Dalhousie University’s Killam Alumni Fund), the Killam Predoctoral Scholarship Level 2 (Doctoral), the SSHRC Doctoral Fellowship, and the Nova Scotia Graduate Scholarship (Doctoral)."
+    },
+    {
+      "funder_name": "Killam International Research Award"
+    },
+    {
+      "funder_name": "Social Sciences and Humanities Research Council",
+      "award_title": "SSHRC Doctoral Fellowship"
+    },
+    {
+      "funder_name": "Nova Scotia Graduate Scholarship (Doctoral)"
     }
   ],
-  "acknowledgements": "Data collected in the Embodied Cognitive Science Unit (ECSU), Okinawa Institute of Science and Technology (OIST), Japan."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "beh",
+    "eeg"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "7.19 GB (206 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".md",
+    ".png",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG hyperscanning dataset from ten dyads (20 participants) performing a cooperative two-player rhythmic shooting game, in which partners shot targets alternately, simultaneously, or independently. Recordings used two 64-channel Brain Products BrainAmp amplifiers sampled on a shared hardware clock, so each pair is sample-aligned. Pre- and post-task resting-state EEG, continuous game behavioural signals, and self-report questionnaires on display comfort, game familiarity, and coordination are included.",
+  "methods_description": "Two participants' 64-channel actiCAP caps were connected to separate BrainAmp amplifiers and recorded together by BrainVision Recorder as a single 129-channel stream at 1000 Hz (reference FCz, ground Fpz). The game was built in Unity and synchronized via Lab Streaming Layer. Each dyad played 90 trials of 12 s across three conditions (alternating, simultaneous, free) and completed two 2-minute eyes-open resting-state recordings. The data were converted from XDF to BIDS with MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "joint action"
+    },
+    {
+      "term": "rhythmic coordination"
+    },
+    {
+      "term": "dyadic interaction"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "2732e76e2974c430ac2c64a15f41d0574b806eeb0e8bb9c2ae959aaed69de84a"
 }
