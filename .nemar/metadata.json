@@ -6,6 +6,27 @@
   "methods_description": "Two 64-channel Easycap actiCAP caps were connected to separate Brain Products BrainAmp amplifiers and recorded together in BrainVision Recorder as one 129-channel stream at 1000 Hz, referenced to FCz with ground at Fpz. Game events and behaviour were captured with Lab Streaming Layer from a Unity game. The task comprised 10 blocks of 9 twelve-second trials, plus 2-minute eyes-open resting-state recordings before and after the task. Original XDF recordings were converted to BIDS with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
+  "modalities": [
+    "beh",
+    "eeg"
+  ],
+  "sizes": [
+    "7.2 GB (206 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".md",
+    ".png",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "2732e76e2974c430ac2c64a15f41d0574b806eeb0e8bb9c2ae959aaed69de84a",
   "authors": {
     "Saisha S. Rankaduwa": {},
     "Chen Lam Loh": {},
@@ -72,26 +93,5 @@
     {
       "funder_name": "Saisha S. Rankaduwa was supported by the Killam International Research Award (which is supported by Dalhousie University’s Killam Alumni Fund), the Killam Predoctoral Scholarship Level 2 (Doctoral), the SSHRC Doctoral Fellowship, and the Nova Scotia Graduate Scholarship (Doctoral)."
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Neuroimaging Dataset",
-  "modalities": [
-    "beh",
-    "eeg"
-  ],
-  "sizes": [
-    "7.19 GB (206 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".gz",
-    ".json",
-    ".md",
-    ".png",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "2732e76e2974c430ac2c64a15f41d0574b806eeb0e8bb9c2ae959aaed69de84a"
+  ]
 }
